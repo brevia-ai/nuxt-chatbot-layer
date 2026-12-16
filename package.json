@@ -2,6 +2,8 @@
   "name": "nuxt-chatbot-layer",
   "type": "module",
   "version": "0.3.1",
+  "license": "MIT",
+  "author": "Atlas S.r.l.",
   "main": "./nuxt.config.ts",
   "scripts": {
     "dev": "nuxt dev .playground",
